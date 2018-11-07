@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/FablabTorino/fablabtorino-site/master/img/logoquadrato.png)
