@@ -20,6 +20,15 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 - Studenti👩‍🎓
 - Persone col Cane🐕👨
 
+**Chi lavora sulla panchina?**
+- Pusher
+- Rider (pony express)
+- Studente
+- Freelance che telefona o lavora al PC
+
+
+
+
 ### Quando
 #### Quanto é l'ultima volta che ti sei seduto su una panchina?
 --> 6 mesi fa | 3 mesi fa | 1 mese fa | una settimana fa | una volta alla settimana | ogni giorno | 
