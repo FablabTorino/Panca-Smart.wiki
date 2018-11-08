@@ -19,6 +19,7 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 - Coppie 👨‍❤️‍💋‍👨👩‍❤️‍💋‍👩💑 
 - Studenti👩‍🎓
 - Persone col Cane🐕👨
+- Gente che aspetta il Bus
 
 **1.2 Chi *lavora* sulla panchina?** (domanda alternativa a precedente alla seguente, da inserire nella prima)
 - Pusher
