@@ -26,16 +26,34 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 - Studente
 - Freelance che telefona o lavora al PC
 
-### 2 Storytelling e Gamification
+
+### 2 COSA: Funzionalità, Storytelling e Gamification
+
+2.1 Connessione WIFI
+2.2 Ricarica Cellulare --> Magari a manovella? 🚴‍♀️
+2.3 Pompa Bicicletta? 🚴‍♀️
+2.4 Bacheca Pubblica (non anonima, magari usando le APi di [Decidi Torino](https://deciditorino.it/)
 
 Ho messo qui un paio di storie che sono venute fuori, alternative. Partono dall'assunto che ci sia più di una panchina. 
-- [Dead Drops| https://deaddrops.com/] (thanks to Giorgio Alloati)
-- [Fair Bike | https://www.the-incredible-machine.com/fairbike.html] [Economist | https://www.economist.com/christmas-specials/2017/12/19/how-bike-sharing-conquered-the-world] (Marcel or Simone?)
+- [Dead Drops](https://deaddrops.com) (thanks to Giorgio Alloati)
+- [Fair Bike](https://www.the-incredible-machine.com/fairbike.html) [Economist](https://www.economist.com/christmas-specials/2017/12/19/how-bike-sharing-conquered-the-world) (Marcel or Simone?)
 - *Something else goes here but can't remember* 
+- AI of Bench?
 
 
-### Quando
+### Quando e Quanto
+
 #### Quanto é l'ultima volta che ti sei seduto su una panchina?
 --> 6 mesi fa | 3 mesi fa | 1 mese fa | una settimana fa | una volta alla settimana | ogni giorno | 
 
 #### A che ora ti siedi su una panchina? E che cosa vedi? 
+
+
+### Stackeholders Possibili
+
+- ISPs?
+- Riders e Delivery
+- Locali che condividono il Dehor
+- Sport
+- Ministero Della Salute / Assessorati Vari?
+- 
