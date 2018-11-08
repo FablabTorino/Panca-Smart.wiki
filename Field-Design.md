@@ -4,7 +4,9 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 
 #### Team dei presenti: Fernanda Trujillo, Lorenzo Martini, Davide Gomba, Luigi ??
 
-### Argomenti
+## Argomenti
+
+### CHI
 
 #### Persone sulla Panchina:
 **Età**: 0-99  
@@ -12,9 +14,14 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 **Tipologie**:  
 - Donna con Bambino che allatta 🤰👶, 
 - Nonni con Nipoti 👴👦
-- Ragazzini delle Medie alla Prima Uscita 👦 
+- Ragazzini delle Medie alla Prima Uscita 👦👨 
 - Immigrati🧜‍♀️🧜
 - Coppie 👨‍❤️‍💋‍👨👩‍❤️‍💋‍👩💑 
 - Studenti👩‍🎓
 - Persone col Cane🐕👨
 
+### Quando
+#### Quanto é l'ultima volta che ti sei seduto su una panchina?
+--> 6 mesi fa | 3 mesi fa | 1 mese fa | una settimana fa | una volta alla settimana | ogni giorno | 
+
+#### A che ora ti siedi su una panchina? E che cosa vedi? 
