@@ -6,9 +6,9 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 
 ## Argomenti
 
-### CHI
+### 1 CHI
 
-#### Persone sulla Panchina:
+#### 1.1 Persone sulla Panchina:
 **Età**: 0-99  
 **Sesso**: M / F / N   
 **Tipologie**:  
@@ -20,13 +20,18 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 - Studenti👩‍🎓
 - Persone col Cane🐕👨
 
-**Chi lavora sulla panchina?**
+**1.2 Chi *lavora* sulla panchina?** (domanda alternativa a precedente alla seguente, da inserire nella prima)
 - Pusher
 - Rider (pony express)
 - Studente
 - Freelance che telefona o lavora al PC
 
+### 2 Storytelling e Gamification
 
+Ho messo qui un paio di storie che sono venute fuori, alternative. Partono dall'assunto che ci sia più di una panchina. 
+- [Dead Drops| https://deaddrops.com/] (thanks to Giorgio Alloati)
+- [Fair Bike | https://www.the-incredible-machine.com/fairbike.html] [Economist | https://www.economist.com/christmas-specials/2017/12/19/how-bike-sharing-conquered-the-world] (Marcel or Simone?)
+- *Something else goes here but can't remember* 
 
 
 ### Quando
