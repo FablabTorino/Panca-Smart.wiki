@@ -33,6 +33,9 @@ Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le mo
 2.2 Ricarica Cellulare --> Magari a manovella? 🚴‍♀️  
 2.3 Pompa Bicicletta? 🚴‍♀️  
 2.4 Bacheca Pubblica (non anonima, magari usando le APi di [Decidi Torino](https://deciditorino.it/)  
+2.5 La sua forma? B I S C 8? BISCOTTO?! 🍪
+> in che modo le sua funzionalità influenzano la sua forma?
+
 
 Ho messo qui un paio di storie che sono venute fuori, alternative. Partono dall'assunto che ci sia più di una panchina. 
 - [Dead Drops](https://deaddrops.com) (thanks to Giorgio Alloati)  
@@ -51,6 +54,8 @@ Ho messo qui un paio di storie che sono venute fuori, alternative. Partono dall'
 ### 4 DOVE
 - mappa dello spazio del Baraca (Luigi)
 - possibilità di mettere una coordinata via Maps/OpenStreet maps e proporre una panchina
+
+
 
 ### Stackeholders Possibili
 
