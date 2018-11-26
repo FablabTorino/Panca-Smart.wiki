@@ -1,0 +1,33 @@
+## Incontro con _Emanuele Guastaferro_
+### 19-20 Paso, Fabrizio, Luciano e Riccardo
+Tra i punti di maggior rilievo ci sono:
+* l'ergonomia: in base al tempo di permanenza bisogna prediligere sedute comode (curvatura e schienale) o meno comode (piatte)
+* in base all'età dell'utenza di dovrebbe aggiungere maniglie o punti di appoggio per facilitare il sedersi e l'alzarsi in piedi
+* si possono prevedere già parti che si usurano e predisporre la panca in modo che siano facilmente sostiuibili (es. parti in legno)
+* personalizzare la panca in base alla locazione per renderla tipica di quel posto (es. utilizzare sezioni di binari ferroviari per realizzarla o farla a forma del logo dell'Associazione Baraca)
+* quante persone si devono sedere contemporaneamente? (da aggiungere al questionario)
+* legno è un ottimo materiale: economico, facile da lavorare e caldo.
+
+## Dicussione su quanto è emerso con Emanuele e visione del questionario
+### 22-23 Paso, Enkel, Luciano e Riccardo
+Dal questionari si può già iniziare a prendere in considerazione la forma della panca (a C), il tempo di permanenza (10-30 min) e la compagnia (in compagnia). Questo porta alla necessità di realizzare una seduta comoda che permetta la socializzazione.
+L'uso del legno si presta bene come materiale per realizzare la vera e propria seduta, ma non la struttura portante, inoltre risulta difficile da curvare a basso costo ed in previsione di realizzare parti "consumabili".
+Dallo scopo del bando dovremmo puntare sull'attirare i giovani, ma questo non vuol dire escludere gli anziani costruendo una panca senza punti di appoggio.
+Abbiamo abbozzato qualche forma, principalemente a [ , L (ma con i lati lunghi uguali) e a V (queste ultime due con un tavolino in mezzo, volendo). Nelle varie forme abbiamo sempre posto negli angoli una parte che può fungere sia da appoggio che da contenitore per l'elettronica varia, inoltre può essere la base per la struttura di un pergolato che consenta l'usa gradevole della seduta anche con sole estivo pioggia autunnale.
+
+## Schema dell'elettronica e stima di costi e consumi
+### 23-00 Paso, Enkel e Riccardo
+Abbiamo disegnato lo schema con i componenti che quasi sicuramente andranno a comporre la panca, ipotizzando che la wifi venga attivata da un pulsante e funzionerà per 8h al giorno (in totale e non continuative):
+* Raspberry Pi: per la gestione di Zeroshell (o di quel che sarà) e dei dati raccolti sugli utenti
+* Router: per erogare la wifi (dopo in chat è uscita l'ipotesi che non serva, ma basti la RPi, da verificare!)
+* Arduino (quale poi si vedrà): per gestire l'accensione della RPi e fare data logging dei dati ambientali.
+* Sensori ambientali (temperatura, umidità, pressione atmosferica, pioggia, rumore ecc.) e un RTC per poter mettere il microcontrollore in sleepmode.
+* almeno due prese USB type A da 2A ciascuna.
+* alimentatore: tutte i device lavorano con i 5V e in totale consuma almeno 8A.
+
+Ipotizzando che il sistema consumi 8A a 5V per 8h al giorno e 0.2A per il restante tempo (Arduino e i sensori accesi ogni tot tempo) abbiamo stimato che al giorno verranno consumati circa 300Wh. Inoltre il costo per questi componenti si aggira attorno ai 300€.
+Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie necessarie ipotizzando la necessità di essere autonomi per 8 giorni (vedi schema). Approfondiremo questo argomento quando ci saranno delle bozze della panchina con delle misure (probabilemente prossima riunione).
+
+
+![schema](schema)
+
