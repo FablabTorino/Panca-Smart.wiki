@@ -1,3 +1,5 @@
+### Schema dell'elettronica e stima di costi e consumi
+
 Le funzionalità smart della panchina sono divise in due categorie:
 * di base (wifi, ricarica usb)
 * extra (sensori ambientali, luci, schermo informativo)
@@ -11,8 +13,7 @@ La parte di controllo a basso livello e monitoraggio ambientale sarà fatta tram
 
 L'alimentazione al momento è prevista tramite batterie al gel che offrono un buon compromesso di potenza e cicli di ricarica. [battteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html?LGWCODE=1535;111971&gclid=EAIaIQobChMIj_2t5sjm3gIV06SaCh1q-gbnEAQYASABEgI4sfD_BwE)
 
-## Schema dell'elettronica e stima di costi e consumi
-### 23-00 Paso, Enkel e Riccardo
+
 Abbiamo disegnato lo schema con i componenti che quasi sicuramente andranno a comporre la panca, ipotizzando che la wifi venga attivata da un pulsante e funzionerà per 8h al giorno (in totale e non continuative):
 * Raspberry Pi: per la gestione di Zeroshell (o di quel che sarà) e dei dati raccolti sugli utenti
 * Router: per erogare la wifi (dopo in chat è uscita l'ipotesi che non serva, ma basti la RPi, da verificare!)
@@ -21,9 +22,10 @@ Abbiamo disegnato lo schema con i componenti che quasi sicuramente andranno a co
 * almeno due prese USB type A da 2A ciascuna.
 * alimentatore: tutte i device lavorano con i 5V e in totale consuma almeno 8A.
 
+Consumi:
+
 Ipotizzando che il sistema consumi 8A a 5V per 8h al giorno e 0.2A per il restante tempo (Arduino e i sensori accesi ogni tot tempo) abbiamo stimato che al giorno verranno consumati circa 300Wh. Inoltre il costo per questi componenti si aggira attorno ai 300€.
 Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie necessarie ipotizzando la necessità di essere autonomi per 8 giorni (vedi schema). Approfondiremo questo argomento quando ci saranno delle bozze della panchina con delle misure (probabilemente prossima riunione).
-
 
 ![schema](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/photo_report-20181121.jpg)
 
