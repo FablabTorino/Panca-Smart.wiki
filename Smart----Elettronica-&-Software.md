@@ -9,6 +9,8 @@ Per le funzionalità wifi sarà usato zeroshell che permette di gestire gli acce
 
 La parte di controllo a basso livello e monitoraggio ambientale sarà fatta tramite arduino con un datalogger su sd.
 
+L'alimentazione al momento è prevista tramite batterie al gel che offrono un buon compromesso di potenza e cicli di ricarica. [battteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html?LGWCODE=1535;111971&gclid=EAIaIQobChMIj_2t5sjm3gIV06SaCh1q-gbnEAQYASABEgI4sfD_BwE)
+
 
 | BOM | quantità | prezzo unitario | totale | fornitore | Mechanical Drawings | Links | 
 | --- | ---- | ---- | --- | ---- | --- | --- |
