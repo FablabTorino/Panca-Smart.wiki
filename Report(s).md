@@ -12,6 +12,9 @@ Dobbiamo sviluppare un sistema per fare domande online ed in altri luoghi di agg
 * Creazione di un report condiviso aggiornato ad ogni incontro in questa pagina
 * Confronti dei due gruppi Phisical (strutturale) e Elettronico.  
 
+---
+
+
 # Report merc 21 nov 2018
 ## Incontro con _Emanuele Guastaferro_
 ### 19-20 Paso, Fabrizio, Luciano e Riccardo
