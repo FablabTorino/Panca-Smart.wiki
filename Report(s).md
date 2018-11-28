@@ -1,4 +1,17 @@
 
+# Report merc 28 nov 2018
+
+## Riassunto delle puntate precedenti.
+
+Luigi Fernanda e Lorenzo sono stati il 27 Novembre 2018 e due settimane prima, il 13 Novembre, ad intervistare gli utenti del Baraca. Ad oggi abbiamo intervistato 16 utenti. 
+Dobbiamo sviluppare un sistema per fare domande online ed in altri luoghi di aggregazione in giro per la città. 
+
+## Temi trattati stasera
+
+- Struttura della Wiki
+- Creazione di un report condiviso aggiornato ad ogni incontro in questa pagina
+- Confronti dei due gruppi Phisical (strutturale) e Elettronico.  
+
 # Report merc 21 nov 2018
 ## Incontro con _Emanuele Guastaferro_
 ### 19-20 Paso, Fabrizio, Luciano e Riccardo
