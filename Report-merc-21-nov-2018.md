@@ -29,5 +29,5 @@ Ipotizzando che il sistema consumi 8A a 5V per 8h al giorno e 0.2A per il restan
 Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie necessarie ipotizzando la necessità di essere autonomi per 8 giorni (vedi schema). Approfondiremo questo argomento quando ci saranno delle bozze della panchina con delle misure (probabilemente prossima riunione).
 
 
-![schema](schema)
+![schema](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/photo_report-20181121.jpg)
 
