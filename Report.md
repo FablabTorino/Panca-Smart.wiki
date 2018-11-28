@@ -1,3 +1,5 @@
+
+# Report merc 21 nov 2018
 ## Incontro con _Emanuele Guastaferro_
 ### 19-20 Paso, Fabrizio, Luciano e Riccardo
 Tra i punti di maggior rilievo ci sono:
