@@ -32,5 +32,6 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | BOM | quantità | prezzo unitario | totale | fornitore | Mechanical Drawings | Links | 
 | --- | ---- | ---- | --- | ---- | --- | --- |
 | Raspberry PI B+ | 1 | €29,49 | €29,49 | RS | ND | [rs](https://it.rs-online.com/web/p/kit-di-sviluppo-per-processori-e-microcontrollori/1373331/) | 
+| Arduino MKRZero | 1 | €20,90 | €20,90 | Arduino | ND | [Arduino](https://store.arduino.cc/arduino-mkrzero) |
 
 
