@@ -33,5 +33,7 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | --- | ---- | ---- | --- | ---- | --- | --- |
 | Raspberry PI B+ | 1 | €29,49 | €29,49 | RS | ND | [rs](https://it.rs-online.com/web/p/kit-di-sviluppo-per-processori-e-microcontrollori/1373331/) | 
 | Arduino MKRZero | 1 | €20,90 | €20,90 | Arduino | ND | [Arduino](https://store.arduino.cc/arduino-mkrzero) |
+| Sensori | vari | € | € | Arduino | ND | [Arduino](https://store.arduino.cc) |
+| Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
 
 
