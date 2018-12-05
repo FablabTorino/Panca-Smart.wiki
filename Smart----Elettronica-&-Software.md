@@ -13,6 +13,7 @@ La parte di controllo a basso livello e monitoraggio ambientale sarà fatta tram
 
 L'alimentazione al momento è prevista tramite batterie al gel che offrono un buon compromesso di potenza e cicli di ricarica. [battteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html?LGWCODE=1535;111971&gclid=EAIaIQobChMIj_2t5sjm3gIV06SaCh1q-gbnEAQYASABEgI4sfD_BwE)
 
+I pannelli solari, servono a mantenere cariche le batterie.
 [pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html)
 
 Abbiamo disegnato lo schema con i componenti che quasi sicuramente andranno a comporre la panca, ipotizzando che la wifi venga attivata da un pulsante e funzionerà per 8h al giorno (in totale e non continuative):
@@ -35,6 +36,7 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | Raspberry PI B+ | 1 | €29,49 | €29,49 | RS | ND | [rs](https://it.rs-online.com/web/p/kit-di-sviluppo-per-processori-e-microcontrollori/1373331/) | 
 | Arduino MKRZero | 1 | €20,90 | €20,90 | Arduino | ND | [Arduino](https://store.arduino.cc/arduino-mkrzero) |
 | Sensori | vari | € | € | Arduino | ND | [Arduino](https://store.arduino.cc) |
+| Pannelli | 2 | €155 | €155 | Aliexpress | ND | [Pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html) |
 | Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
 
 
