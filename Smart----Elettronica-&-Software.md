@@ -16,6 +16,9 @@ L'alimentazione al momento è prevista tramite batterie al gel che offrono un bu
 I pannelli solari, servono a mantenere cariche le batterie.
 [pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html)
 
+Il controller della ricarica gestisce i pannelli, batterie e alimentazione.
+[regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html)
+
 Abbiamo disegnato lo schema con i componenti che quasi sicuramente andranno a comporre la panca, ipotizzando che la wifi venga attivata da un pulsante e funzionerà per 8h al giorno (in totale e non continuative):
 * Raspberry Pi: per la gestione di Zeroshell (o di quel che sarà) e dei dati raccolti sugli utenti
 * Router: per erogare la wifi (dopo in chat è uscita l'ipotesi che non serva, ma basti la RPi, da verificare!)
@@ -37,6 +40,7 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | Arduino MKRZero | 1 | €20,90 | €20,90 | Arduino | ND | [Arduino](https://store.arduino.cc/arduino-mkrzero) |
 | Sensori | vari | € | € | Arduino | ND | [Arduino](https://store.arduino.cc) |
 | Pannelli | 2 | €155 | €155 | Aliexpress | ND | [Pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html) |
+| Regolatore | 1 | €20 | €20 | Aliexpress | ND | [Regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html) |
 | Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
 
 
