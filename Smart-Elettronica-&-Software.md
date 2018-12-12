@@ -38,7 +38,8 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | --- | ---- | ---- | --- | ---- | --- | --- |
 | Raspberry PI B+ | 1 | €29,49 | €29,49 | RS | ND | [rs](https://it.rs-online.com/web/p/kit-di-sviluppo-per-processori-e-microcontrollori/1373331/) | 
 | Arduino MKRZero | 1 | €20,90 | €20,90 | Arduino | ND | [Arduino](https://store.arduino.cc/arduino-mkrzero) |
-| AM2302 (temp. e umidità) | 1 | €19,62 | €19,62 | Adafruit | [datasheet](https://cdn-shop.adafruit.com/datasheets/Digital+humidity+and+temperature+sensor+AM2302.pdf) | [Robot-Italy](https://www.robot-italy.com/it/am2302-wired-dht22-temperature-humidity-sensor.html)
+| AM2302 (temp. e umidità) | 1 | €19,62 | €19,62 | Adafruit | [datasheet](https://cdn-shop.adafruit.com/datasheets/Digital+humidity+and+temperature+sensor+AM2302.pdf) | [Robot-Italy](https://www.robot-italy.com/it/am2302-wired-dht22-temperature-humidity-sensor.html) |
+| DS3231 RTC | 1 | €18,25 | €18,25 | Adafruit | [datasheet](https://learn.adafruit.com/adafruit-ds3231-precision-rtc-breakout/downloads) | [Robot-Italy](https://www.robot-italy.com/it/adafruit-ds3231-precision-rtc-breakout.html) |
 | Sensori | vari | € | € | Arduino | ND | [Arduino](https://store.arduino.cc) |
 | Pannelli | 2 | €155 | €155 | Aliexpress | ND | [Pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html) |
 | Regolatore | 1 | €20 | €20 | Aliexpress | ND | [Regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html) |
