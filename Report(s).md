@@ -1,4 +1,26 @@
 
+# Report sabato 28 Dicembre 2018
+
+### Presenti: Luciano, Giancarlo, Rosario, Davide.
+
+Il tema principale dell'incontro orbita intorno agli acquisti da fare, e sul prossimo sprint di inizio Gennaio. 
+Rosario prova a installare Zeroshell sulla RAspberry PI. 
+Luciano Giancarlo e Davide si confrontano sull'uso del casting di cemento per creare la panchina, e si accordano per fare un test su un vaso in cui inserire Elettronica, Pannelli solari e fare dei test meccanici per la futura Panchina. 
+Prossimi step:
+- Finalizzare il test di zeroshell su pi (rosario)
+- Raccolta info su casting di cemento (tutti, ma soprattutto Luciano, Giancarlo, Davide)
+- Design (su Invento o Fusion) della fioriera, e immaginare come (fresandola o tagliandola) fare il casting. Ipotizzarne il peso. 
+- Confrontarsi con gli altri su questo Design Mercoledì 9/1 alle 19:00
+- Produzione Casting giovedì 10/1 e venerdì 11/1.
+- Data ipotetica del "primo casting" Sabato 12/1 alle ore 15:00
+- Data ipotetica di installazione della fioriera (elemento curva della panchina?) settimana 21/1 
+
+Happy days to everybody!
+Happy New Year!
+
+
+---
+
 # Report merc 28 nov 2018
 
 ## Riassunto delle puntate precedenti.
