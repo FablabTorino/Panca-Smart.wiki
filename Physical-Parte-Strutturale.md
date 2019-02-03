@@ -21,5 +21,10 @@ Da una ricerca di Luciano sono stati acquistati i materiali per ricreare - con p
 | 2 |  4,25 kg | 0,75l | 60g |
 | 3 |  4,25 kg | 0,75l | 120g |
 
-
+Commenti di GB nella chat da tenere a mente:
+> come si può vedere dalle foto pubblicate da Francesco, ieri abbiamo dato una occhiata alle piastrelle.
+risultato direi soddisfacente.
+> il materiale copia molto bene la superficie del cassero e si stacca facilmente. 
+all'apparenza è piuttosto robusto, tra un po' d tempo proveermo anche qualche stress test per capirne le doti meccaniche.
+> Per contro, abbiamo riscontrato un ritiro significativo che dovremo gestire in un qualche modo
 
