@@ -10,4 +10,13 @@ Su reddit Davide si é imbattuto in una serie di link che parlavano del GFRC (Gl
 
 Da una ricerca di Luciano sono stati acquistati i materiali per ricreare - con proporzioni nostre sperimentali - un cemento con fibra di vetro. 
 
+### Test per la tenuta del cemento su spessori bassi (20 mm)
+
+![Test Didasalia](../wiki/img/test_didascalia.png)
+
+
+1. Geolite magma (pura) = 4,25 kg x 0,75l
+ 2. Geolite magma con fibra 1 = 4,25kg x 0,75l x 60g di fibra
+ 3. .... x 120gr
+
 
