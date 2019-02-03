@@ -1,6 +1,6 @@
 
 # Report sabato 28 Dicembre 2018
-[create an anchor](#anchors-in-markdown)
+#anchors-in-markdown
 
 
 ### Presenti: Luciano, Giancarlo, Rosario, Davide.
