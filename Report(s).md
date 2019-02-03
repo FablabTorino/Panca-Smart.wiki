@@ -1,12 +1,15 @@
-[Report sabato 28 Dicembre 2018](#28-dec)
+[Report Gennaio 2019](#gen-19)
+[Report 28 Dicembre 2018](#28-dec)
+[Report 13 Dicembre 2018](#13-dec)
+[Report 28 Novembre 2018](#28-nov)
+[Report 21 Novembre 2018](#21-nov)
+
+#  <h4 id="gen-19"> Report Gennaio 2019 </h4>
 
 
 #  <h4 id="28-dec"> Report sabato 28 Dicembre 2018 </h4>
 
 ### Presenti: Luciano, Giancarlo, Rosario, Davide.
-
-
-
 
 Il tema principale dell'incontro orbita intorno agli acquisti da fare, e sul prossimo sprint di inizio Gennaio. 
 Rosario prova a installare Zeroshell sulla RAspberry PI. 
@@ -25,6 +28,8 @@ Happy New Year!
 
 ---
 
+#  <h4 id="13-dec"> Report sabato 13 Dicembre 2018 </h4>
+
 Nella serata odierna ci siamo riuniti ed abbiamo preso alcune decisioni preliminari ed effettuato un disegno di massima per rappresentare la nostra idea.    
 Si è scelto delle doghe di legno di sezione 75x15 trattate in autoclave in quanto garantiscono una resistenza in durata contro gli agenti atmosferici.    
 Si dimensiona la struttura metallica scegliendo un profilato rettangolare 60x20x2.    
@@ -32,14 +37,12 @@ Si è pensato ad inserire una 'maniglia' realizzata in metallo per agevolare il 
 Per quanto concerne la tettoia si ritiene necessario introdurre una grondaia, eseguire studi per verificare la rigidità della struttura quando viene sottoposta al vento o neve.    
 Ci sono state fornite le dimensione di eventuali batterie (2 batterie di 330x170x220); si è verificato con esito positivo la presenza di spazio nella parte ad angolo.    
 
-
-
 ![modello-1](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/model_pps_20181212.jpg)
 ![modello-2](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/model_pps_20181212_2.jpg)
 
 ---
 
-# Report merc 28 nov 2018
+#  <h4 id="28-nov"> Report sabato 28 Novembre 2018 </h4>
 
 ## Riassunto delle puntate precedenti.
 
@@ -54,10 +57,12 @@ Dobbiamo sviluppare un sistema per fare domande online ed in altri luoghi di agg
 
 ---
 
+#  <h4 id="21-nov"> Report Mercoledì 21 Novembre 2018 </h4>
 
-# Report merc 21 nov 2018
 ## Incontro con _Emanuele Guastaferro_
+
 ### 19-20 Paso, Fabrizio, Luciano e Riccardo
+
 Tra i punti di maggior rilievo ci sono:
 * l'ergonomia: in base al tempo di permanenza bisogna prediligere sedute comode (curvatura e schienale) o meno comode (piatte)
 * in base all'età dell'utenza di dovrebbe aggiungere maniglie o punti di appoggio per facilitare il sedersi e l'alzarsi in piedi
