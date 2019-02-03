@@ -1,8 +1,9 @@
-[Report Gennaio 2019](#gen-19)
-[Report 28 Dicembre 2018](#28-dec)
-[Report 13 Dicembre 2018](#13-dec)
-[Report 28 Novembre 2018](#28-nov)
-[Report 21 Novembre 2018](#21-nov)
+* [Report Gennaio 2019](#gen-19)  
+* [Report 28 Dicembre 2018](#28-dec)  
+* [Report 13 Dicembre 2018](#13-dec)  
+* [Report 28 Novembre 2018](#28-nov)  
+* [Report 21 Novembre 2018](#21-nov)  
+
 
 #  <h4 id="gen-19"> Report Gennaio 2019 </h4>
 
