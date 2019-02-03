@@ -33,12 +33,12 @@ Commenti di GB nella chat da tenere a mente:
 > come si può vedere dalle foto pubblicate da Francesco, ieri abbiamo dato una occhiata alle piastrelle.
 risultato direi soddisfacente.
 > il materiale copia molto bene la superficie del cassero e si stacca facilmente. 
-all'apparenza è piuttosto robusto, tra un po' d tempo proveermo anche qualche stress test per capirne le doti meccaniche.
+all'apparenza è piuttosto robusto, tra un po' d tempo proveremo anche qualche stress test per capirne le doti meccaniche.
 > Per contro, abbiamo riscontrato un ritiro significativo che dovremo gestire in un qualche modo
 
 ### Cassero
 
-Si é proceduto, con grande discreto investimento di tempo da parte di GB e dei ragazzi, alla realizzaione del Cassero, che ora é pronto per un test vero e proprio: stay tuned!
+Si é proceduto, con grande investimento di tempo da parte del team "muratori del Sabato pomeriggio", alla realizzazione del Cassero, che ora é pronto per un test vero e proprio: stay tuned!
 
 ![cassero 1](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/cassero.jpg)
 ![cassero 2](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/cassero-2.jpg)
