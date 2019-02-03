@@ -15,8 +15,11 @@ Da una ricerca di Luciano sono stati acquistati i materiali per ricreare - con p
 ![Test GFRC](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/test_didascalia.png)
 
 
-1. Geolite magma (pura) = 4,25 kg x 0,75l
- 2. Geolite magma con fibra 1 = 4,25kg x 0,75l x 60g di fibra
- 3. .... x 120gr
+# Mattonella | Geolite Magma | H2O | Fibra di Vetro
+------------ | ------------- | ------------- | -------------
+1 |  4,25 kg | 0,75l | -
+1 |  4,25 kg | 0,75l | 60g
+1 |  4,25 kg | 0,75l | 120g
+
 
 
