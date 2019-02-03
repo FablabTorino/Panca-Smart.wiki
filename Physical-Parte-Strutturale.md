@@ -15,6 +15,14 @@ Da una ricerca di Luciano sono stati acquistati i materiali per ricreare - con p
 ![Test GFRC](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/test_didascalia.png)
 
 
+Le proporzione del materiale sono frutto di una ricerca condotta con un contatto di Luigi (nome?) e riferimenti da uno degli articoli sopracitati (per documentazione copio qui le proporzioni americane - che fanno però riferimento ad altri materiali) 
+
+> Ingredients for vertical back coat:
+> • 23.5 pounds portland cement
+> • 1 quart acrylic emulsion
+> • 19 to 20 pounds No. 30 silica sand
+> • 1 pound AR glass fiber
+
 |  Mattonella   |   Geolite Magma   |   H2O   |   Fibra di Vetro |
 | ------------ | ------------- | ------------- | ------------- |
 | 1 |  4,25 kg | 0,75l | - |
@@ -28,3 +36,9 @@ risultato direi soddisfacente.
 all'apparenza è piuttosto robusto, tra un po' d tempo proveermo anche qualche stress test per capirne le doti meccaniche.
 > Per contro, abbiamo riscontrato un ritiro significativo che dovremo gestire in un qualche modo
 
+### Cassero
+
+Si é proceduto, con grande discreto investimento di tempo da parte di GB e dei ragazzi, alla realizzaione del Cassero, che ora é pronto per un test vero e proprio: stay tuned!
+
+![cassero 1](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/cassero.jpg)
+![cassero 2](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/cassero-2.jpg)
