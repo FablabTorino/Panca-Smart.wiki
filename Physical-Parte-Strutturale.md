@@ -15,11 +15,11 @@ Da una ricerca di Luciano sono stati acquistati i materiali per ricreare - con p
 ![Test GFRC](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/test_didascalia.png)
 
 
-# Mattonella | Geolite Magma | H2O | Fibra di Vetro
------------- | ------------- | ------------- | -------------
-1 |  4,25 kg | 0,75l | -
-1 |  4,25 kg | 0,75l | 60g
-1 |  4,25 kg | 0,75l | 120g
+|  Mattonella   |   Geolite Magma   |   H2O   |   Fibra di Vetro |
+| ------------ | ------------- | ------------- | ------------- |
+| 1 |  4,25 kg | 0,75l | - |
+| 2 |  4,25 kg | 0,75l | 60g |
+| 3 |  4,25 kg | 0,75l | 120g |
 
 
 
