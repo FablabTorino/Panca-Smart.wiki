@@ -7,7 +7,7 @@
 
 #  <h4 id="gen-19"> Report Gennaio 2019 </h4>
 
-Gennaio 2019 é stato contraddistinto da uno sforzo parallelo. Da una parte Giancarlo, Luciano, Luigi Riccardo e Fabrizio si sono "gettati" (mai parola fu più idonea per definire lo sforzo) nella realizzazione di un cassero in grado di testare le caratteristiche meccaniche del cemento rinforzato con Fibra di Verto (maggiori info nella sezione Materiali) dall'altra Rosario ed Enkel hanno portato avanti il lavoro con Zero Shell su PI. 
+Gennaio 2019 é stato contraddistinto da uno sforzo parallelo. Da una parte Giancarlo, Luciano, Luigi Riccardo e Fabrizio si sono "gettati" (mai parola fu più idonea per definire lo sforzo) nella realizzazione di un cassero in grado di testare le caratteristiche meccaniche del cemento rinforzato con Fibra di Verto (maggiori info nella [sezione Materiali](https://github.com/FablabTorino/Panca-Smart/wiki/Physical-Parte-Strutturale)) dall'altra Rosario ed Enkel hanno portato avanti il lavoro con Zero Shell su PI. 
 Siamo arrivati a Febbraio.
 
 Il team con il cassero (non ci sono Enkel Rosario e Paso nella foto)
