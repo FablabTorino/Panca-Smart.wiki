@@ -12,7 +12,7 @@ Da una ricerca di Luciano sono stati acquistati i materiali per ricreare - con p
 
 ### Test per la tenuta del cemento su spessori bassi (20 mm)
 
-![Test Didasalia](../wiki/img/test_didascalia.png)
+![Test GFRC](https://github.com/FablabTorino/Panca-Smart/blob/master/wiki/img/test_didascalia.png)
 
 
 1. Geolite magma (pura) = 4,25 kg x 0,75l
