@@ -1,10 +1,7 @@
+[Report sabato 28 Dicembre 2018](#28-dec)
 
-# Report sabato 28 Dicembre 2018
 
-<h4 id="login-optional-fields">
-Optional Fields
-</h4>
-
+#  <h4 id="28-dec"> Report sabato 28 Dicembre 2018 </h4>
 
 ### Presenti: Luciano, Giancarlo, Rosario, Davide.
 
@@ -35,7 +32,7 @@ Si è pensato ad inserire una 'maniglia' realizzata in metallo per agevolare il 
 Per quanto concerne la tettoia si ritiene necessario introdurre una grondaia, eseguire studi per verificare la rigidità della struttura quando viene sottoposta al vento o neve.    
 Ci sono state fornite le dimensione di eventuali batterie (2 batterie di 330x170x220); si è verificato con esito positivo la presenza di spazio nella parte ad angolo.    
 
-[see above](#login-optional-fields)
+
 
 ![modello-1](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/model_pps_20181212.jpg)
 ![modello-2](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/model_pps_20181212_2.jpg)
