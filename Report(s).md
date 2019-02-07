@@ -16,9 +16,9 @@ Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge f
 
 **Cosa é stato fatto:**
 
-1 ricerca sul campo
-2 Gruppo Materiali
-2.1 Design Cassero
+1 ricerca sul campo  
+2 Gruppo Materiali  
+2.1 Design Cassero  
 2.2 Approviggionamento e acquisto materiali
 2.3 Produzione Cassero
 2.4 test materici vari (da ripetere per Politecnico)
