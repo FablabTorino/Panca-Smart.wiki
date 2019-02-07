@@ -16,32 +16,32 @@ Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge f
 
 **Cosa é stato fatto:**
 
-1 ricerca sul campo  
+1 Ficerca sul Campo / Field Design 
 2 Gruppo Materiali  
 2.1 Design Cassero  
-2.2 Approviggionamento e acquisto materiali
-2.3 Produzione Cassero
-2.4 test materici vari (da ripetere per Politecnico)
-3 HW/SW
-3.1 BOM --> TODO da pushare
-3.2 requisiti
-3.3 test fattibilità TODO
-3.4 Identificare SIM (vodafone?) TODO
+2.2 Approviggionamento e acquisto materiali  
+2.3 Produzione Cassero  
+2.4 test materici vari (da ripetere per Politecnico)  
+3 HW/SW  
+3.1 BOM --> TODO da pushare  
+3.2 requisiti  
+3.3 test fattibilità TODO  
+3.4 Identificare SIM (vodafone?) TODO  
 
 ** Cose che rimangono da fare:**
-4 Design BOM / Design della panchina **3 Settimane**
-4.1 Indagine a figure vicine (o lontane) a noi per avere consigli o giudizi sul design (elenco non pubblico)
-4.2 [Certificazione LEED](https://www.certificazioneleed.com/edifici/)
-5 Produzione Cassero e Panchina
-6 Codice e Firmware --> TODO
-7 Documentazione
-8 Installazione
+4 Design BOM / Design della panchina **3 Settimane**  
+4.1 Indagine a figure vicine (o lontane) a noi per avere consigli o giudizi sul design (elenco non pubblico)  
+4.2 [Certificazione LEED](https://www.certificazioneleed.com/edifici/)  
+5 Produzione Cassero e Panchina  
+6 Codice e Firmware --> TODO  
+7 Documentazione  
+8 Installazione  
 
-Recap TODO:
-- Costo panchine OGR @Luciano
-- Costi certificazione LEED? @Luigi?
-- Design Panchina @Luigi @riccardo 3 settimane
-- Produzione codice e Firmware (da pushare su branch codice e firmware) @enkel @Rosario 1m
+Recap TODO: 
+- Costo panchine OGR **@Luciano**  
+- Costi certificazione LEED? **@Luigi**?  
+- Design Panchina **@Luigi @riccardo** *3 settimane*  
+- Produzione codice e Firmware (da pushare su branch codice e firmware) **@enkel @Rosario** *1m*  
 
 
 #  <h4 id="gen-19"> Report Gennaio 2019 </h4>
