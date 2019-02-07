@@ -16,13 +16,13 @@ Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge f
 
 **Cosa é stato fatto:**
 
-1 Ficerca sul Campo / Field Design 
-2 Gruppo Materiali  
+1. Ficerca sul Campo / Field Design 
+2. Gruppo Materiali  
 2.1 Design Cassero  
 2.2 Approviggionamento e acquisto materiali  
 2.3 Produzione Cassero  
 2.4 test materici vari (da ripetere per Politecnico)  
-3 HW/SW  
+3. HW/SW  
 3.1 BOM --> TODO da pushare  
 3.2 requisiti  
 3.3 test fattibilità TODO  
