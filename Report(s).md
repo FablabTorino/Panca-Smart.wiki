@@ -28,7 +28,7 @@ Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge f
 3.3 test fattibilità TODO  
 3.4 Identificare SIM (vodafone?) TODO  
 
-** Cose che rimangono da fare:**
+**Cose che rimangono da fare:**  
 4 Design BOM / Design della panchina **3 Settimane**  
 4.1 Indagine a figure vicine (o lontane) a noi per avere consigli o giudizi sul design (elenco non pubblico)  
 4.2 [Certificazione LEED](https://www.certificazioneleed.com/edifici/)  
