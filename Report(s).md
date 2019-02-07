@@ -7,10 +7,18 @@
 
 #  <h4 id="feb-6-19"> Report Gennaio 2019 </h4>
 
-#### Riunione post colata by Giancarlo, Luciano e Fabrizio
+#### Serata decisamente spumeggiante (letterlamente). Riunione post colata by Giancarlo, Luciano e Fabrizio
+Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge fuori, mentre Fabrizio é corso in bagno a riempire un grande secchio di acqua e creare peso. 
 
-![Team](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/colata.jpg)
+![Giancarlo e Luciano fermano le bollicine lol](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/colata.jpg)
 
+### Riunione di analisi su quello che é stato fatto e quello che c'é ancora da fare
+
+#### Cosa é stato fatto:
+
+###### 1 ricerca sul campo
+###### 2 Gruppo Materiali
+* 2.1  Design Cassero
 
 
 
