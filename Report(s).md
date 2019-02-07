@@ -24,7 +24,26 @@ Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge f
 2.4 test materici vari (da ripetere per Politecnico)
 3 HW/SW
 3.1 BOM --> TODO da pushare
-<span style="color:red">some **This is Red Bold.** text</span>
+3.2 requisiti
+3.3 test fattibilità TODO
+3.4 Identificare SIM (vodafone?) TODO
+
+** Cose che rimangono da fare:**
+4 Design BOM / Design della panchina **3 Settimane**
+4.1 Indagine a figure vicine (o lontane) a noi per avere consigli o giudizi sul design (elenco non pubblico)
+4.2 [Certificazione LEED](https://www.certificazioneleed.com/edifici/)
+5 Produzione Cassero e Panchina
+6 Codice e Firmware --> TODO
+7 Documentazione
+8 Installazione
+
+Recap TODO:
+- Costo panchine OGR @Luciano
+- Costi certificazione LEED? @Luigi?
+- Design Panchina @Luigi @riccardo 3 settimane
+- Produzione codice e Firmware (da pushare su branch codice e firmware) @enkel @Rosario 1m
+
+
 #  <h4 id="gen-19"> Report Gennaio 2019 </h4>
 
 Gennaio 2019 é stato contraddistinto da uno sforzo parallelo. Da una parte Giancarlo, Luciano, Luigi Riccardo e Fabrizio si sono "gettati" (mai parola fu più idonea per definire lo sforzo) nella realizzazione di un cassero in grado di testare le caratteristiche meccaniche del cemento rinforzato con Fibra di Verto (maggiori info nella [sezione Materiali](https://github.com/FablabTorino/Panca-Smart/wiki/Physical-Parte-Strutturale)) dall'altra Rosario ed Enkel hanno portato avanti il lavoro con Zero Shell su PI. 
