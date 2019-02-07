@@ -7,21 +7,24 @@
 
 #  <h4 id="feb-6-19"> Report Gennaio 2019 </h4>
 
-#### Serata decisamente spumeggiante (letterlamente). Riunione post colata by Giancarlo, Luciano e Fabrizio
+#### Serata decisamente spumeggiante (letteralmente). Riunione post colata by Giancarlo, Luciano e Fabrizio
 Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge fuori, mentre Fabrizio é corso in bagno a riempire un grande secchio di acqua e creare peso. 
 
 ![Giancarlo e Luciano fermano le bollicine lol](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/colata.jpg)
 
 ### Riunione di analisi su quello che é stato fatto e quello che c'é ancora da fare
 
-#### Cosa é stato fatto:
+**Cosa é stato fatto:**
 
-###### 1 ricerca sul campo
-###### 2 Gruppo Materiali
-* 2.1  Design Cassero
-
-
-
+1 ricerca sul campo
+2 Gruppo Materiali
+2.1 Design Cassero
+2.2 Approviggionamento e acquisto materiali
+2.3 Produzione Cassero
+2.4 test materici vari (da ripetere per Politecnico)
+3 HW/SW
+3.1 BOM --> TODO da pushare
+<span style="color:red">some **This is Red Bold.** text</span>
 #  <h4 id="gen-19"> Report Gennaio 2019 </h4>
 
 Gennaio 2019 é stato contraddistinto da uno sforzo parallelo. Da una parte Giancarlo, Luciano, Luigi Riccardo e Fabrizio si sono "gettati" (mai parola fu più idonea per definire lo sforzo) nella realizzazione di un cassero in grado di testare le caratteristiche meccaniche del cemento rinforzato con Fibra di Verto (maggiori info nella [sezione Materiali](https://github.com/FablabTorino/Panca-Smart/wiki/Physical-Parte-Strutturale)) dall'altra Rosario ed Enkel hanno portato avanti il lavoro con Zero Shell su PI. 
