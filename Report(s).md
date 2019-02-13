@@ -15,7 +15,6 @@ Ed ecco la Fioriera nella sua completezza!!!
 
 ![Fioriera fresca di giornata](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/fioriera.jpg)
 
-
 #  <h4 id="feb-6-19"> Report 6 Febbraio 2019 </h4>
 
 #### Serata decisamente spumeggiante (letteralmente). Riunione post colata by Giancarlo, Luciano e Fabrizio
