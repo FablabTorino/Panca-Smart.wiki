@@ -1,3 +1,4 @@
+* [Report 9 Febbraio 2019](#feb-9-19)  
 * [Report 6 Febbraio 2019](#feb-6-19)  
 * [Report Gennaio 2019](#gen-19)  
 * [Report 28 Dicembre 2018](#28-dec)  
@@ -5,7 +6,17 @@
 * [Report 28 Novembre 2018](#28-nov)  
 * [Report 21 Novembre 2018](#21-nov)  
 
-#  <h4 id="feb-6-19"> Report Gennaio 2019 </h4>
+#  <h4 id="feb-9-19"> Report 9 Febbraio 2019 </h4>
+
+#### Quanto di meglio fare un Sabato pomeriggio: apertura del cassero!!
+Tre giorni dopo aver colato la malta nel cassero, è ora di aprire e vedere che cosa è successo.
+
+Ed ecco la Fioriera nella sua completezza!!!
+
+![Fioriera fresca di giornata](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/fioriera.jpg)
+
+
+#  <h4 id="feb-6-19"> Report 6 Febbraio 2019 </h4>
 
 #### Serata decisamente spumeggiante (letteralmente). Riunione post colata by Giancarlo, Luciano e Fabrizio
 Qui Giancarlo e Luciano cercano di tenere un elemento del prototipo che spinge fuori, mentre Fabrizio é corso in bagno a riempire un grande secchio di acqua e creare peso. 
