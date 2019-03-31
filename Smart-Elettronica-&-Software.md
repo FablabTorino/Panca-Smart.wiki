@@ -50,6 +50,8 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
 
 #### Diagramma a blocchi
-![block diagram](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/block-diagram.png)
+![block diagram](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/block-diagram.png)    
+[block-diagram.draw.io](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/block-diagram.draw.io). Made with [draw.io](https://www.draw.io/).
+
 
 
