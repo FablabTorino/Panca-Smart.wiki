@@ -58,7 +58,8 @@ I dati vengono salvati su scheda SD ogni minuto in formato JSON.
 Esempio:
 ```json
 {
-  "time": "YYYY-MM-DDThh:mm",
+  "time": 1554128881,
+  "wakeup time": 1554128521,
   "data": {
     "battery": 12.4,
     "solar": 12.5,
@@ -71,6 +72,7 @@ Esempio:
     "gas_resistance": 24
   }
 }
+
 ```
 
 
