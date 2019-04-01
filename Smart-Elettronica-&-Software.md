@@ -53,5 +53,24 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 ![block diagram](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/block-diagram.png)    
 [block-diagram.draw.io](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/block-diagram.draw.io). Made with [draw.io](https://www.draw.io/).
 
+#### Storage dei dati
+I dati vengono salvati su scheda SD ogni minuto in formato JSON.   
+Esempio:
+```json
+{
+  "time": "YYYY-MM-DDThh:mm",
+  "data": {
+    "battery": 12.4,
+    "solar": 12.5,
+    "backup battery": 3.5
+  },
+  "weather": {
+    "temperature": 23.5,
+    "humidity": 65.5,
+    "pressure": 115000,
+    "gas_resistance": 24
+  }
+}
+```
 
 
