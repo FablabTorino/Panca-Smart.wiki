@@ -44,6 +44,7 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | BME680 | 1 | €19,65 | €19,65 | Adafruit | [datasheet](https://cdn-shop.adafruit.com/product-files/3660/BME680.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Adafruit/3660?qs=W0yvOO0ixfFypXCClAyRMg%3d%3d) |
 | Step-Down 5V@3A | 1 | €8,69 | €8,69 | Adafruit | [datasheet](https://cdn-shop.adafruit.com/datasheets/MP2307_r1.9.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Adafruit/1385?qs=sGAEpiMZZMsMyYRRhGMFNorfz5JdG1wzTvKAskwn8tY%3D) |
 | Illuminated pushbutton | 1 | €1,31 | €1,31 | Adafruit | [product page](https://www.adafruit.com/product/1439) | [Mouser](https://www.mouser.it/ProductDetail/Adafruit/1439?qs=sGAEpiMZZMsMyYRRhGMFNpWzrZR5ylXGGeRzl9p6NJE%3D) |
+| Modulo relè | 1 | €6,99 | €6,99 | - | - | [Amazon](https://www.amazon.it/RingSun-canali-Consiglio-SRD-05VDC-SL-C-Arduino/dp/B071GCBTN2/) |
 | Pannelli | 2 | €155 | €155 | Aliexpress | ND | [Pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html) |
 | Regolatore | 1 | €20 | €20 | Aliexpress | ND | [Regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html) |
 | Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
