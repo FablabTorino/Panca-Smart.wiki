@@ -34,10 +34,13 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 
 ![schema](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/photo_report-20181121.jpg)
 
-#### Bill of materials
+### BOM (Bill of materials)
 
-| nome | quantità | prezzo unit. | subtot. | produttore | info| vendor | 
-| --- | ---- | ---- | --- | ---- | --- | --- |
+#### Servizi
+Fornitura Wifi e raccolta dati ambientali
+
+| Nome | Quantità | Prezzo unit. | Subtot. | Produttore | Info | Vendor | 
+| --- | --- | --- | --- | --- | --- | --- |
 | Raspberry Pi 3B+ | 1 | €29,47 | €29,47 | Raspberry Pi | [RPi page](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) | [RS](https://it.rs-online.com/web/p/kit-di-sviluppo-per-processori-e-microcontrollori/1373331/)  | 
 | Scatola di derivazione | 1 | €4,08 | €4,08 | ABB | [datasheet](https://docs-emea.rs-online.com/webdocs/0af8/0900766b80af841f.pdf) | [RS](https://it.rs-online.com/web/p/scatole-di-derivazione/0454943/) |  
 | Arduino MKRZero | 1 | €21,04| €21,04 | Arduino | [Arduino page](https://store.arduino.cc/arduino-mkrzero) | [Mouser](https://www.mouser.it/ProductDetail/Arduino/ABX00012?qs=sGAEpiMZZMve4%2fbfQkoj%252bDrLpsCEkRH%2fsVuAkjNxdLI%3d) |
@@ -46,11 +49,21 @@ Abbiamo anche fatto qualche calcolo per dimensionare le eventuali batterie neces
 | Step-Down 5V@3A | 1 | €8,69 | €8,69 | Adafruit | [datasheet](https://cdn-shop.adafruit.com/datasheets/MP2307_r1.9.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Adafruit/1385?qs=sGAEpiMZZMsMyYRRhGMFNorfz5JdG1wzTvKAskwn8tY%3D) |
 | Illuminated pushbutton | 1 | €1,31 | €1,31 | Adafruit | [product page](https://www.adafruit.com/product/1439) | [Mouser](https://www.mouser.it/ProductDetail/Adafruit/1439?qs=sGAEpiMZZMsMyYRRhGMFNpWzrZR5ylXGGeRzl9p6NJE%3D) |
 | Modulo relè | 1 | €2,53 | €2,53 | Seeed Studio | [datasheet](https://raw.githubusercontent.com/SeeedDocument/Grove-Relay/master/res/Relay_Datasheet.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Seeed-Studio/103020005?qs=sGAEpiMZZMuLbNBUzHtSwz%252BKfhGlZ0BeGVGgkAhnLDzhmVWRNVUJUQ%3D%3D) |
-| Prolunga USB tipo A | 2 | €14,86 | €29,72 | Amphenol | [datasheet](https://www.mouser.it/datasheet/2/18/Amphenol_08162018_USBA-1389436.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Amphenol-Pcd/USBAPSCC2203A?qs=sGAEpiMZZMsgIz308WEU0x0022UdA98a3NWy%252BdFZUQavf3G1yHdFVw%3D%3D) |
 | E3372 modem LTE | 1 | €49,99 | €49,99 | Huawei | - | [Amazon](https://www.google.com/url?q=https://www.amazon.it/Huawei-E3372-High-Speed-Surfstick-Chiavetta-Internet/dp/B011BRKPLE/&sa=D&ust=1554903611953000&usg=AFQjCNEGL_kq3S_yqigYJHu5GTn8kWU7Sg) |
+
+#### Alimentazione
+Ricarica solare e prese USB
+
+| Nome | Quantità | Prezzo unit. | Subtot. | Produttore | Info | Vendor | 
+| --- | --- | --- | --- | --- | --- | --- |
 | Pannelli solari | 2 | €155 | €155 | Aliexpress | ND | [Pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html) |
 | Regolatore di carica | 1 | €20 | €20 | Aliexpress | ND | [Regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html) |
 | Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
+| Prolunga USB tipo A | 2 | €14,86 | €29,72 | Amphenol | [datasheet](https://www.mouser.it/datasheet/2/18/Amphenol_08162018_USBA-1389436.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Amphenol-Pcd/USBAPSCC2203A?qs=sGAEpiMZZMsgIz308WEU0x0022UdA98a3NWy%252BdFZUQavf3G1yHdFVw%3D%3D) |
+| Connettore diramazione femmina | 1 | €11,19 | €11,19 | ABB | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/1368624/) | 
+| Connettore diramazione maschio | 1 | €11,36 | €11,36 | ABB | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/1368623/) | 
+| Connettori a pannello | 1 | €6,27 | €6,27 | Multi Contact | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/7947243/) |
+
 
 #### Diagramma a blocchi
 ![block diagram](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/block-diagram.png)    
