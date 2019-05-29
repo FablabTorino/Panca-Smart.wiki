@@ -51,6 +51,7 @@ Fornitura Wifi e raccolta dati ambientali
 | Modulo relè | 1 | €2,53 | €2,53 | Seeed Studio | [datasheet](https://raw.githubusercontent.com/SeeedDocument/Grove-Relay/master/res/Relay_Datasheet.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Seeed-Studio/103020005?qs=sGAEpiMZZMuLbNBUzHtSwz%252BKfhGlZ0BeGVGgkAhnLDzhmVWRNVUJUQ%3D%3D) |
 | E3372 modem LTE | 1 | €49,99 | €49,99 | Huawei | - | [Amazon](https://www.google.com/url?q=https://www.amazon.it/Huawei-E3372-High-Speed-Surfstick-Chiavetta-Internet/dp/B011BRKPLE/&sa=D&ust=1554903611953000&usg=AFQjCNEGL_kq3S_yqigYJHu5GTn8kWU7Sg) |
 
+
 #### Alimentazione
 Ricarica solare e prese USB
 
@@ -60,6 +61,7 @@ Ricarica solare e prese USB
 | Regolatore di carica | 1 | €20 | €20 | Aliexpress | ND | [Regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html) |
 | Batterie gel (110Ah) | 2 | €211.90 | €423,80 | orange-marine | ND | [Batteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html) |
 | Prolunga USB tipo A | 2 | €14,86 | €29,72 | Amphenol | [datasheet](https://www.mouser.it/datasheet/2/18/Amphenol_08162018_USBA-1389436.pdf) | [Mouser](https://www.mouser.it/ProductDetail/Amphenol-Pcd/USBAPSCC2203A?qs=sGAEpiMZZMsgIz308WEU0x0022UdA98a3NWy%252BdFZUQavf3G1yHdFVw%3D%3D) |
+| Morsetti batteria | 1 | €8,99 | €8,99 | Amazon | - | [Amazon](https://www.amazon.it/EnRise-Connettori-Batteria-Terminali-Morsetti/dp/B07C3ZGF3B) |
 | Connettore diramazione femmina | 1 | €11,19 | €11,19 | ABB | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/1368624/) | 
 | Connettore diramazione maschio | 1 | €11,36 | €11,36 | ABB | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/1368623/) | 
 | Connettori a pannello | 1 | €6,27 | €6,27 | Multi Contact | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/7947243/) |
