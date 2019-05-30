@@ -16,6 +16,7 @@ Il Comune ci chiede un riassunto delle puntate precedenti, diviso in **AVANZAMEN
 
 #### Avanzamento Attività: 
 
+Il team ha svolto una analisi sul territorio per identificare 
 
 #  <h4 id="feb-9-19"> Report 9 Febbraio 2019 </h4>
 
