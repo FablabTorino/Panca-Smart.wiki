@@ -1,3 +1,4 @@
+* [Report 29 Maggio 2019](#may-29-19)  
 * [Report 9 Febbraio 2019](#feb-9-19)  
 * [Report 6 Febbraio 2019](#feb-6-19)  
 * [Report Gennaio 2019](#gen-19)  
@@ -5,6 +6,16 @@
 * [Report 13 Dicembre 2018](#13-dec)  
 * [Report 28 Novembre 2018](#28-nov)  
 * [Report 21 Novembre 2018](#21-nov)  
+
+
+#  <h4 id="may-29-19"> Report 29 Maggio 2019 </h4>
+
+#### Ruinione in Casa Jasmina come i Carbonari
+
+Il Comune ci chiede un riassunto delle puntate precedenti, diviso in **AVANZAMENTO ATTIVITÀ AL 27/05/2019**, **CRITICITÀ / SCOSTAMENTI** e **1° TRANCHE RENDICONTAZIONE PREVISTA** ed **EVENTI PREVISTI PER MAGGIO/GIUGNO/LUGLIO**
+
+#### Avanzamento Attività: 
+
 
 #  <h4 id="feb-9-19"> Report 9 Febbraio 2019 </h4>
 
