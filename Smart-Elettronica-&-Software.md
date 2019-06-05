@@ -65,6 +65,7 @@ Ricarica solare e prese USB
 | Connettore diramazione femmina | 1 | €11,19 | €11,19 | ABB | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/1368624/) | 
 | Connettore diramazione maschio | 1 | €11,36 | €11,36 | ABB | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/1368623/) | 
 | Connettori a pannello | 1 | €6,27 | €6,27 | Multi Contact | - | [RS](https://it.rs-online.com/web/p/connettori-per-fotovoltaico/7947243/) |
+| Connettori cavo pannello solare | 1 | €9,99 | €9,99 ||| [Amazon](https://www.amazon.it/Pasway-HC4-PV10C-connettori-pannelli-impermeabili/dp/B01N0VP1WQ/?th=1)|
 
 
 #### Diagramma a blocchi
