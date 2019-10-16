@@ -78,11 +78,9 @@ Esempio:
 ```json
 {
   "time": 1554128881,
-  "wakeup time": 1554128521,
   "data": {
     "battery": 12.4,
     "solar": 12.5,
-    "backup battery": 3.5
   },
   "weather": {
     "temperature": 23.5,
