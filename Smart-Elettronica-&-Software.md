@@ -1,23 +1,26 @@
 ### Schema dell'elettronica e stima di costi e consumi
 
-Le funzionalità smart della panchina sono divise in due categorie:
-* di base (wifi, ricarica usb)
-* extra (sensori ambientali, luci, schermo informativo)
+Le funzionalità smart della panchina sono:
+* WiFi
+* Ricarica USB
+* monitoraggio ambientale (temperatura, umidità, pressione atmosferica e qualità dell'aria)
 
-La panchina sarà autonoma dal punto di vista energetico quindi le funzionalità saranno erogate solo se necessarie/richieste. 
-Per questo scopo la panchina avrà un pulsante di attivazione delle funzionalità smart, che poi si disattivano automaticamente dopo un periodo di inattività.
+La panchina sarà autonoma dal punto di vista energetico quindi la WiFi verrà erogato solo su richiesta. 
+Per questo scopo avrà un pulsante di attivazione, che poi si disattiverà automaticamente dopo un periodo di inattività.
 
-Per le funzionalità wifi sarà usato zeroshell che permette di gestire gli accessi, i log degli stessi, le funzionalità di routing, vpn etc. [zeroshell](https://zeroshell.org/)
+Per le funzionalità WiFi è stato usato [Kupiki Hotspot](https://github.com/pihomeserver/Kupiki-Hotspot-Script).
 
-La parte di controllo a basso livello e monitoraggio ambientale sarà fatta tramite arduino con un datalogger su sd.
+La parte di controllo a basso livello e monitoraggio ambientale è stata realizzata con Arduino MKRZERO con un datalogger su scheda SD.
 
 L'alimentazione al momento è prevista tramite batterie al gel che offrono un buon compromesso di potenza e cicli di ricarica. [battteria](https://www.orange-marine.it/batterie-nautiche/1535-batteria-nautica-gel-deep-cycle-12-v.html?LGWCODE=1535;111971&gclid=EAIaIQobChMIj_2t5sjm3gIV06SaCh1q-gbnEAQYASABEgI4sfD_BwE)
 
 I pannelli solari, servono a mantenere cariche le batterie.
 [pannelli](https://it.aliexpress.com/item/solar-panel-200w-placa-solar-100w-monocrystalline-solar-cell-100w-solar-battery-25-year-free-maintenance/32288755057.html)
 
-Il controller della ricarica gestisce i pannelli, batterie e alimentazione.
+Il controller della ricarica gestisce i pannelli, batterie, alimentazione e ricarica USB.
 [regolatore](https://it.aliexpress.com/item/Strumenti-di-MPPT-REGOLATORE-di-Carica-Solare-Solare-del-Pannello-di-Batteria-Regolatore-Dual-USB-Display/32923413103.html)
+
+
 
 Abbiamo disegnato lo schema con i componenti che quasi sicuramente andranno a comporre la panca, ipotizzando che la wifi venga attivata da un pulsante e funzionerà per 8h al giorno (in totale e non continuative):
 * Raspberry Pi: per la gestione di Zeroshell (o di quel che sarà) e dei dati raccolti sugli utenti
@@ -69,7 +72,7 @@ Ricarica solare e prese USB
 
 
 #### Diagramma a blocchi
-![block diagram](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/img/block-diagram.png)    
+![block diagram](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/block-diagram-lapanca.png)    
 [block-diagram.draw.io](https://raw.githubusercontent.com/FablabTorino/Panca-Smart/master/wiki/block-diagram.draw.io). Made with [draw.io](https://www.draw.io/).
 
 #### Storage dei dati
