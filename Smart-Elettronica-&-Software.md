@@ -1,4 +1,5 @@
 ### Schema dell'elettronica e stima di costi e consumi
+TEAM: Enkel, Rosario e Paso
 
 Le funzionalità smart della panchina sono:
 * WiFi
