@@ -2,7 +2,7 @@
 
 Mercoledì 8 Novembre 2018 ci siamo incontrati per confrontarci e redigere le modalità di ricerca sul territorio, in merito alle aspettative sull'uso della nostra Panchina Smart. E' stato un bellissimo confronto ed il mio compito di oggi é farne un report.
 
-#### Team dei presenti: Fernanda Trujillo, Lorenzo Martini, Davide Gomba, Luigi ??
+#### Team dei presenti: Fernanda Trujillo, Lorenzo Martini, Davide Gomba, Luigi Cosenza
 
 ## Argomenti
 
