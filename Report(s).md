@@ -17,6 +17,7 @@ Per produrre una documentazione adeguata potremmo parlare di:
 * la storia (un report di cosa é successo)
 * Lo step di analisi sul territorio, l'analisi sulle funzionalità, lo step di ricerca sui materiali (Politecnico?), il primo prototipo, ricerca di Design (Progetti del Cottini), Parte di Elettronica. Realizzazione prodotto finale.
 * Installazione
+* Verifica 
 
 #  <h4 id="may-29-19"> Report 29 Maggio 2019 </h4>
 
