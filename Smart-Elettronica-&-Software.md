@@ -82,7 +82,7 @@ Esempio:
 ```json
 {
   "time": 1554128881,
-  "data": {
+  "status": {
     "battery": 12.4,
     "solar": 12.5,
   },
